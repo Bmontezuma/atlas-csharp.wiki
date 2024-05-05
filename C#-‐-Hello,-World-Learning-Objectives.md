@@ -1,4 +1,4 @@
-![Thanos](https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeG5mYWt6YzY3bjZveGo0YnU1NTM2dDl3Nm1rdXM2bmhnbWlwems0eSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/npszbmF6GwHSw/giphy.gif)
+![gif](https://www.bing.com/th/id/OGC.316b5c541049351949a80c3c4b27de1e?pid=1.7&rurl=http%3a%2f%2f38.media.tumblr.com%2f24874591a84c11282950cc2a131fe59b%2ftumblr_msqjj5uu9h1rzvzxdo1_500.gif&ehk=HeRByIXRCtXG%2bwEMitgtwEvGqSdowbJRx5JWItvCaCk%3d)
 
 # ***Learning Objectives***
 # ***What is the meaning behind the name C#?***

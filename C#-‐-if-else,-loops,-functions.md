@@ -41,6 +41,7 @@ else
 ```
 
 ### ***Determining the outcome of a battle based on player and enemy stats***
+![gif](https://media3.giphy.com/media/s0FsE5TsEF8g8/source.gif)
 
 ```csharp
 int playerAttack = 20;

@@ -25,6 +25,7 @@ else
 ```
 
 ### ***Checking if the player has enough health to continue playing***
+![gif](https://media2.giphy.com/media/woNmRHtMNhWFpyZDLo/giphy.gif)
 
 ```csharp
 int playerHealth = 30;

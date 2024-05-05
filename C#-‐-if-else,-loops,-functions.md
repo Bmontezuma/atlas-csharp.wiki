@@ -8,6 +8,7 @@ If statements in C# are similar to Python. They allow you to execute different b
 ## ***Examples of If Statements***
 
 ### ***Checking if the player has enough coins to purchase an item***
+![gif](https://media1.tenor.com/images/7db68a601d5cc4f39cb699f06ff9c3f8/tenor.gif?itemid=9665789)
 
 ```csharp
 int playerCoins = 100;

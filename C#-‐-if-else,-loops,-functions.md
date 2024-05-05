@@ -62,6 +62,7 @@ else
 ```
 
 ### ***Checking if the player has reached a certain level to unlock a feature***
+![gif](https://media1.tenor.com/images/bb49a68cafa5f616edb3bf7d7364a0a9/tenor.gif?itemid=15731385)
 
 ```csharp
 int playerLevel = 10;

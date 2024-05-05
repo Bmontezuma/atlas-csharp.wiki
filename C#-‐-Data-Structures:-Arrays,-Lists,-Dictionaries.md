@@ -1,3 +1,4 @@
+![gif](https://th.bing.com/th/id/R.6ab8aa55aa1b839fb6c3d760c712fff3?rik=JzFBbp%2brRY%2bRrA&pid=ImgRaw&r=0)
 # ***How to create and use arrays***
 ***Arrays*** in ***C#*** are used to store multiple values of the same data type in a single variable. You can create an array in C# using square brackets ***`[]`***, specifying the data type followed by the array name and its size 
 

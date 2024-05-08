@@ -1,5 +1,5 @@
 
-# ***Csharp - Structs, Enumerations***
+# ***C\# - Structs, Enumerations***
 ### ***What is a struct:***
 ![gif](https://user-images.githubusercontent.com/36276403/87549592-af8fb600-c6b6-11ea-847c-7e88b08d6397.gif)
 

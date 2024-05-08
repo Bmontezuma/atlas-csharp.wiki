@@ -1,3 +1,4 @@
+![gif](https://media.giphy.com/media/fwEPVxQuugbQVmwmN9/giphy.gif)
 # ***CSharp - Exceptions***
 ## ***Exceptions and Their Use***
 ### ***What are exceptions and when to use them:***

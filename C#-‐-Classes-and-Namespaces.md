@@ -1,4 +1,5 @@
 # ***Csharp - Classes and Namespaces***
+![gif](https://resources.jetbrains.com/help/img/idea/2023.3/cl_namespace_snippets.animated.gif)
 ### ***How to document C\# code with XML comments***
 C# supports XML documentation comments, which are used to generate documentation for code elements like classes, methods, properties, etc. You can add XML comments by starting with three forward slashes (***///***) above the code element you want to document.
 ```csharp
